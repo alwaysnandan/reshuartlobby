@@ -1,12 +1,10 @@
 title: Art Class Details
-description: "Discover Your Inner Artist: Art Classes for Kids & Adults!\n\nWelcome to Reshu Art Lobby, where creativity knows no age! We are passionate about providing a space where everyone from curious kids to seasoned adults can explore their artistic potential. Whether you're a beginner eager to pick up a paintbrush or an experienced artist looking to refine your skills, we have something for you!\_\n\n"
+description: "\n"
 hero:
+  eyebrow: Discover Your Inner Artist
   crumbs: Classes
   title: Art classes for *kids & adults*
-  lede: >-
-    Welcome to Reshu Art Lobby, where creativity knows no age. Whether you are
-    picking up a brush for the first time or refining your craft, there is a
-    place for you.
+  lede: "Welcome to Reshu Art Lobby, where creativity knows no age! We are passionate about providing a space where everyone from curious kids to seasoned adults can explore their artistic potential. Whether you're a beginner eager to pick up a paintbrush or an experienced artist looking to refine your skills, we have something for you!\_"
   art_seed: 5
   buttons:
     - label: Register
