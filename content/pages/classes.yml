@@ -1,10 +1,12 @@
-title: Class Details & Fees
-description: Art class structure, levels and fees for kids and adults at Reshu Art Lobby in Chantilly and Ashburn, VA.
+title: Art Class Details
+description: "Discover Your Inner Artist: Art Classes for Kids & Adults!\n\nWelcome to Reshu Art Lobby, where creativity knows no age! We are passionate about providing a space where everyone from curious kids to seasoned adults can explore their artistic potential. Whether you're a beginner eager to pick up a paintbrush or an experienced artist looking to refine your skills, we have something for you!\_\n\n"
 hero:
   crumbs: Classes
   title: Art classes for *kids & adults*
-  lede: Welcome to Reshu Art Lobby, where creativity knows no age. Whether you are picking up a brush for the first time or refining your craft, there is a place for you.
-  art: watercolor
+  lede: >-
+    Welcome to Reshu Art Lobby, where creativity knows no age. Whether you are
+    picking up a brush for the first time or refining your craft, there is a
+    place for you.
   art_seed: 5
   buttons:
     - label: Register
@@ -28,13 +30,15 @@ sections:
             text: A welcoming studio full of tools, resources and fellow makers.
       - eyebrow: Your teachers
         heading: Five dedicated *artists*
+        body: >-
+          Request a trial class: it helps our teachers assess your child’s level
+          and place them in a temporary batch.
         chips:
           - Ms. Reshu
           - Ms. Shivali
           - Ms. Ranu
           - Ms. Anita
           - Ms. Richa
-        body: 'Request a trial class: it helps our teachers assess your child’s level and place them in a temporary batch.'
         button_label: Book a trial
         button_link: https://reshuartlobby.brightpanda.app/
         button_style: link
@@ -43,18 +47,24 @@ sections:
     eyebrow: Structure
     heading: How classes *work*
     numbers:
-      - number: '12'
+      - number: "12"
         title: Weeks
-        text: Each session is twelve weekly classes; payment is made every twelve weeks.
+        text: >-
+          Each session is twelve weekly classes; payment is made every twelve
+          weeks.
       - number: 1h
         title: Weekly
         text: One class a week. Schedules and dates are shared once you enrol.
-      - number: '3'
+      - number: "3"
         title: Levels
-        text: Beginner, intermediate and advanced. Progress follows skill, not the calendar.
+        text: >-
+          Beginner, intermediate and advanced. Progress follows skill, not the
+          calendar.
       - number: 4+
         title: Years old
-        text: Join at any time. Under 7s start with watercolour or oil pastels; 7+ may begin in any art form.
+        text: >-
+          Join at any time. Under 7s start with watercolour or oil pastels; 7+
+          may begin in any art form.
   - layout: prices
     eyebrow: Fees
     heading: In-person *sessions*
@@ -74,10 +84,15 @@ sections:
       - title: Homemaker moms’ morning class
         note: 12 weeks · 1.5 hours
         amount: $350
-    footnote: Art supplies are not included in the fees above — add **$25 per person** to include them. New joiners may enrol in an in-progress batch; the fee is pro-rated.
+    footnote: >-
+      Art supplies are not included in the fees above — add **$25 per person**
+      to include them. New joiners may enrol in an in-progress batch; the fee is
+      pro-rated.
   - layout: cta
     heading: Not sure where to begin?
-    body: Request a free trial class and we will recommend the right art form and level.
+    body: >-
+      Request a free trial class and we will recommend the right art form and
+      level.
     buttons:
       - label: Register
         link: https://reshuartlobby.brightpanda.app/
