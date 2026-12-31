@@ -1,0 +1,57 @@
+/* added to the page only while it is being edited */
+html{scroll-behavior:auto}
+.editing .rv{opacity:1;transform:none;transition:none}
+.editing .card:hover{transform:none}
+.editing .marquee{white-space:normal}.editing .marquee>div{animation:none;padding:0 20px}
+.editing a,.editing button{cursor:pointer}
+[data-t]{outline:1px dashed transparent;outline-offset:5px;border-radius:2px;cursor:text;min-width:1ch;transition:outline-color .15s,background .15s}
+[data-t]:hover{outline-color:#8c355088;background:#8c35500a}
+[data-t]:focus{outline:2px solid #8c3550;background:#ffffff24}
+.dark [data-t]:hover{outline-color:#dfa7b8}.dark [data-t]:focus{outline-color:#dfa7b8}
+[data-t][data-empty]::before{content:attr(data-ph);opacity:.45;font-style:italic}
+span[data-t][data-empty]{display:inline-block}
+[data-m],[data-link]{cursor:pointer}
+[data-m]:hover,[data-link]:hover{outline:2px dashed #8c3550;outline-offset:4px}
+[data-m]{position:relative}
+[data-m]:hover::after{content:"Click to change";position:absolute;inset:auto auto 14px 50%;transform:translateX(-50%);background:#231a24e6;color:#fff;font:500 13px Jost,sans-serif;letter-spacing:0;text-transform:none;padding:7px 14px;border-radius:20px;white-space:nowrap;z-index:2}
+[data-s]{position:relative;min-height:70px}
+[data-s]:hover{box-shadow:inset 0 0 0 1px #8c355033}
+[data-s].ed-on{box-shadow:inset 0 0 0 2px #8c355077}
+[data-i].ed-item{box-shadow:0 0 0 2px #a9845088}
+[data-s]:not(.ed-on) [data-empty]{display:none!important}
+.ed-add{border:1px dashed #a98450;color:#8a6a3c;background:#a984500d;border-radius:4px;padding:12px 18px;font:500 14px Jost,sans-serif!important;letter-spacing:0!important;text-transform:none!important;text-align:center;cursor:pointer;display:none;align-items:center;justify-content:center;min-height:44px}
+.dark .ed-add{color:#e3c795}
+.ed-on .ed-add{display:flex}.ed-on span.ed-add,.ed-on .ed-inline{display:inline-flex}
+.ed-add:hover{background:#a9845026}
+li.ed-add::before{display:none}
+.facts .ed-add{padding:12px}
+.ed-more{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px;font:400 14px Jost,sans-serif}
+.ed-more em{color:inherit;opacity:.6;font-style:normal}
+.ed-more button{border:1px dashed #a98450;background:none;color:inherit;font:500 13px Jost,sans-serif;border-radius:16px;padding:7px 13px}
+.ed-more button:hover{background:#a9845022}
+.ed-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+.ed-gallery .ed-pic{aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line)}
+.ed-gallery svg{width:100%;height:100%}
+.ed-gallery figcaption{padding:10px 2px;font-family:var(--serif);font-size:1.2rem}
+.ed-gallery figcaption b{display:block;font-weight:500}.ed-gallery figcaption small{display:block;font:400 .8rem var(--sans);color:var(--muted)}
+.ed-end{text-align:center;padding:36px 20px;border-top:1px dashed #a98450}
+.ed-end button,#ed-plus button{background:#fff;border:1px solid #8c3550;color:#8c3550;font:500 14px Jost,sans-serif;border-radius:20px;padding:10px 20px;min-height:40px}
+.ed-end button:hover,#ed-plus button:hover{background:#8c3550;color:#fff}
+.announce[data-site],footer[data-site]{position:relative}
+.ed-site{position:absolute;right:10px;bottom:6px;z-index:5;background:#fff;color:#8c3550;border:1px solid #8c3550;border-radius:16px;font:500 12.5px Jost,sans-serif;letter-spacing:0;text-transform:none;padding:4px 12px;opacity:0;transition:opacity .15s}
+[data-site]:hover .ed-site,.ed-site:focus{opacity:1}
+footer .ed-site{top:14px;bottom:auto;opacity:1}
+header.site .ed-site{bottom:-14px}
+@media(hover:none){.ed-site{opacity:1}}
+@media(max-width:1060px){header.site .ed-site{display:none}}
+.editing nav.main{transition:none!important}
+#ed-ui>*{position:absolute;z-index:70}
+.ed-bar{display:flex;align-items:center;background:#231a24;color:#fff;border-radius:6px;box-shadow:0 6px 20px #0004;font:400 13px Jost,sans-serif;overflow:hidden;white-space:nowrap}
+.ed-bar b{font-weight:500;padding:0 12px;opacity:.75}
+.ed-bar button{background:none;border:0;border-left:1px solid #ffffff22;color:#fff;font:500 13px Jost,sans-serif;padding:0 11px;height:36px}
+.ed-bar button:hover:not(:disabled){background:#8c3550}.ed-bar button:disabled{opacity:.3;cursor:default}
+.ed-bar.small button{height:32px;padding:0 10px}.ed-bar.small button:first-child{border:0}
+.ed-bar .del{color:#ffb9c6}
+#ed-plus{left:50%;transform:translate(-50%,-50%)}
+#ed-plus button{white-space:nowrap;box-shadow:0 4px 14px #0002}
+@media(max-width:480px){.ed-bar b{display:none}.ed-bar button{padding:0 10px}}

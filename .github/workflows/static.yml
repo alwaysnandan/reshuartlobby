@@ -2,7 +2,7 @@
 name: Build and deploy site to Pages
 
 on:
-  # Runs on every save from the CMS (a push to main)
+  # Runs on every publish from the editor (a push to main)
   push:
     branches: ["main"]
 

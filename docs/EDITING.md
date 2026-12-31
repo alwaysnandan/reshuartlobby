@@ -1,53 +1,49 @@
 # Editing the Reshu Art Lobby website
 
-You never need to touch code. Everything on the site — titles, text, prices, dates, menu, contact details and pictures — is edited in a web form.
+Open **https://alwaysnandan.github.io/reshuartlobby/edit/** and save it as a bookmark. You see your real website. Click anything to change it.
 
-## Open the editor
+## The first time
 
-1. Go to **https://app.pagescms.org** and choose **Sign in with GitHub**.
-2. Allow Pages CMS to access your repositories when asked, then open **reshuartlobby**.
-3. You will see two areas on the left:
-   - **Pages** — one entry per page of the website.
-   - **Site settings** — the top menu, footer, phone, email, addresses and the announcement bar.
+1. Type your name and paste your access key (see *Access keys* below).
+2. Press **Start editing**. On your own computer you stay signed in.
 
-## Change text, prices or dates
+Want to look around first? Press **Just try it out, without a key**. Nothing you do there changes the website.
 
-1. Open **Pages**, then click the page (for example *summer-camp*).
-2. Scroll to the part you want. A page is made of **Page sections**, top to bottom.
-3. Change the text, then press **Save**.
-4. The live site updates by itself in **1–2 minutes**. Refresh the page to see it.
+## Everyday changes
 
-Tips for text boxes:
-- A blank line starts a new paragraph.
-- `*word*` shows a word in italic colour (used in headings), `**word**` makes it bold.
-- `[link text](https://address)` makes a link.
+| I want to… | Do this |
+|---|---|
+| Change words, prices or dates | Click them and type. |
+| Make words bold, coloured, bigger, centred, a list or a link | Select them, then use the bar at the top. |
+| Change a photo or a button | Click it. |
+| Add photos to a gallery | Click the gallery, then **+ Add photos**. You can pick many at once. |
+| Add another price, card, fact or bullet | Click the list, then **+ Add…** at its end. |
+| Move, copy, restyle or delete a section | Click inside it. Its buttons appear at the top left. **Style** changes the background and spacing. |
+| Add a section | Click a section, then **+ Add a section here** below it. |
+| Add a page | **+ New page** at the top left. |
+| Rename, delete or move a page in the menu | The **⋯** next to the page's name. |
+| Change the menu, phone, email, footer or the strip at the top | **On every page**, at the bottom left. |
 
-## Replace a picture
+## Put it on the website
 
-Every picture slot has a **Photo** field. Click it, upload your photo (or pick one you uploaded before) and save.
-If a slot has no photo, the site shows a decorative illustration instead.
+Press **Publish**. Visitors see the change after a minute or two, and the editor tells you when it is live.
+Until then only you see your changes. They are kept on your computer, so you can close the page and carry on later.
 
-For best results use landscape or portrait photos about 1200 px wide, under 1 MB.
+## Made a mistake?
 
-## Add, remove or reorder things
+- Press **Undo**.
+- Already published? Open **⋯ → History**, press **Open** next to an earlier version, look at it, then press **Publish**.
 
-- Use **Add** in a list (sections, prices, cards, gallery pictures…) to add an item, and the arrows or drag handle to reorder.
-- **Section type** decides how a section looks. Only the fields marked with its name are used — for example *Pictures (for "gallery")* only matters when the type is *gallery*.
+## Access keys (for the owner of the website)
 
-## Menu, phone, email, addresses
+A key works like a house key: whoever has it can change this website. Give each person their own.
 
-Open **Site settings**. Changing the phone number or email there updates the whole site, including the footer and the contact forms.
+1. On the sign-in page open **I don't have an access key** and follow the link to GitHub. Sign in as **alwaysnandan**. The name, a one-year limit and the permission are already filled in.
+2. Under **Repository access** choose **Only select repositories** and pick **reshuartlobby**.
+3. Press **Generate token**, copy the key and paste it on the sign-in page. For another person, send it to them privately.
 
-## Add another editor
-
-1. On GitHub, open the **reshuartlobby** repository → **Settings → Collaborators → Add people**.
-2. Invite them with the **Write** role.
-3. They sign in at https://app.pagescms.org with their own GitHub account and open the same repository.
-
-## If something looks wrong
-
-- Every save is kept as a version on GitHub (the **History** of a file), so any change can be undone.
-- Check the **Actions** tab of the repository: a green tick means the site has updated; a red cross means the last save did not build — send the error to your developer.
+To take someone's key away, or if a key is lost: GitHub → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Delete**.
+A key stops working after a year. Make a new one the same way.
 
 ---
 
@@ -56,12 +52,20 @@ Open **Site settings**. Changing the phone number or email there updates the who
 ```text
 content/site.yml        menu, footer, contact details
 content/pages/*.yml     one file per page (hero + sections)
-uploads/                pictures uploaded from the CMS
+uploads/                photos
 assets/                 style.css, site.js (look and behaviour)
-scripts/build.js        renders content/*.yml into dist/*.html
-.pages.yml              Pages CMS field definitions
-.github/workflows/      builds with `npm run build` and deploys dist/ to GitHub Pages
+editor/                 the editor, published at /edit/
+  editor.js               screens, editing, publishing
+  text.js                 styled text <-> Markdown
+  content.js              section types and starting points
+  github.js               reads and saves files through the GitHub API
+scripts/render.js       content -> HTML, shared by the build and the editor
+scripts/build.js        writes dist/
 ```
 
-Local preview: `npm install`, then `npm run dev`, and open http://localhost:5057.
-Section types are implemented in `scripts/build.js` (`L.<layout>`); add a new one there and in `.pages.yml`.
+`npm run dev` builds and serves the site on http://localhost:5057 (editor at `/edit/`, use practice mode). `npm test` checks the text conversion and that every page builds.
+
+- There is no server. The editor calls the GitHub API from the browser with the editor's fine-grained token (Contents: read and write, this repository only). The token is kept in that browser's storage. All sites under `alwaysnandan.github.io` share that storage, so do not host untrusted pages there.
+- One publish is one commit. GitHub Actions then builds and deploys; `version.json` tells the editor which commit is live.
+- If two people changed the same page, the editor asks which one to keep. Changes to different pages are combined.
+- To add a section type: add it to `L` in `render.js` and to `SECTIONS`, `SECTION_NAMES`, `LIST_OF` and `NEW_ITEM` in `content.js`.
