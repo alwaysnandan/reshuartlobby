@@ -1,8 +1,10 @@
 name: Reshu Art Lobby
 tagline: Artist · Studio
-description: Art classes for kids and adults, workshops, summer camps and paint parties in Chantilly and Ashburn, Virginia.
+description: >-
+  Art classes for kids and adults, workshops, summer camps and paint parties in Chantilly and
+  Ashburn, Virginia.
 announcement:
-  text: Spring ’26 registration is open — online & in person
+  text: Spring ’27 registration is open — online & in person
   link_label: Enrol now
   link: https://reshuartlobby.brightpanda.app/
 register_button:
