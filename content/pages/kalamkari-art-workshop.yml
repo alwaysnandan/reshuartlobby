@@ -1,0 +1,54 @@
+title: Kalamkari Art Workshop
+description: >-
+  A hands-on workshop in Kalamkari, the traditional hand-painted art of India, at Reshu Art Lobby in
+  Northern Virginia.
+hero:
+  crumbs: Workshops
+  title: '*Kalamkari* art workshop'
+  lede: Paint your own Ganesha in one of India’s oldest hand-painted traditions.
+  image: uploads/kalamkari-ganesha.jpg
+  caption: Kalamkari painting of a dancing Ganesha
+  buttons:
+    - label: Ask about dates
+      link: contact
+sections:
+  - layout: facts
+    facts:
+      - label: Length
+        value: 3 days
+      - label: Each day
+        value: 2 hours
+      - label: You take home
+        value: Your own Ganesha painting
+      - label: Materials
+        value: Included
+  - layout: columns
+    blocks:
+      - eyebrow: The art
+        heading: Hand-painted *stories*
+        body: >-
+          Kalamkari is a traditional Indian art form in which intricate designs are painted by hand.
+          The motifs are inspired by mythology, nature and culture, and are worked in ink with
+          watercolor or acrylic.
+
+
+          You will learn freehand drawing, create your own piece, and explore the history and
+          significance of the craft.
+      - eyebrow: What to expect
+        heading: Your *workshop*
+        body: >-
+          Over the workshop you will paint a beautiful Ganesha using the traditional Kalamkari
+          technique.
+        list:
+          - text: Handmade paper, 12 × 16 inches
+          - text: Colors, pen, ink and tools provided in the studio
+          - text: Step-by-step guidance
+  - layout: cta
+    heading: Interested in the *next workshop*?
+    body: Write to us for the next dates and fees.
+    buttons:
+      - label: Ask a question
+        link: contact
+      - label: See open classes
+        link: https://reshuartlobby.brightpanda.app/
+        style: outline

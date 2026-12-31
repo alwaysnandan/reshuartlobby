@@ -1,0 +1,112 @@
+title: NASA Langley Art Contest
+description: Artwork by Reshu Art Lobby students for the NASA Langley Student Art Contest, 2023 and 2024.
+hero:
+  crumbs: Gallery
+  title: NASA Langley *art contest*
+  lede: 'Rockets, planets and brave astronauts: what our students painted for the contest.'
+  buttons:
+    - label: See all achievements
+      link: achievements
+      style: outline
+sections:
+  - layout: gallery
+    gallery:
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-01.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-02.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-03.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-04.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-05.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-06.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-07.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-08.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-09.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-10.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-11.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-12.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-13.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-14.jpg
+      - title: Student artwork
+        category: '2024'
+        image: uploads/nasa-2024-15.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-01.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-02.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-03.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-04.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-05.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-06.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-07.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-08.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-09.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-10.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-11.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-12.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-13.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-14.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-15.jpg
+      - title: Student artwork
+        category: '2023'
+        image: uploads/nasa-2023-16.jpg
+  - layout: cta
+    heading: Your child’s art *could be next*
+    body: Join a class and take part in the next contest.
+    buttons:
+      - label: Register
+        link: https://reshuartlobby.brightpanda.app/

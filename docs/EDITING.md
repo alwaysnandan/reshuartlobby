@@ -52,6 +52,7 @@ A key stops working after a year. Make a new one the same way.
 ```text
 content/site.yml        menu, footer, contact details
 content/pages/*.yml     one file per page (hero + sections)
+content/redirects.yml   addresses of the previous website and the pages they lead to
 uploads/                photos
 assets/                 style.css, site.js (look and behaviour)
 editor/                 the editor, published at /edit/

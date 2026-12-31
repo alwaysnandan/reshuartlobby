@@ -42,6 +42,8 @@ nav:
         link: art-forms
       - label: Adult classes
         link: adults
+      - label: Mehndi & henna
+        link: mehndi-classes
       - label: Summer camp
         link: summer-camp
   - label: Workshops
@@ -107,3 +109,7 @@ footer_columns:
         link: https://reshuartlobby.brightpanda.app/
       - label: Contact
         link: contact
+      - label: Privacy
+        link: privacy
+      - label: Terms
+        link: terms-1

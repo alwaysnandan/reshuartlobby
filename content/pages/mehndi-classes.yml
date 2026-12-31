@@ -1,0 +1,78 @@
+title: Mehndi & Henna Classes
+description: >-
+  Learn mehndi (henna) art step by step at Reshu Art Lobby in Chantilly, VA — for beginners and for
+  those who want to go further.
+hero:
+  crumbs: Classes
+  title: Mehndi & *henna* classes
+  lede: >-
+    Discover the beautiful art of mehndi and learn to create stunning designs with creativity and
+    confidence.
+  image: uploads/mehndi-hands.jpg
+  caption: Intricate colorful mehndi design on two hands
+  buttons:
+    - label: Ask about dates
+      link: contact
+sections:
+  - layout: columns
+    blocks:
+      - eyebrow: About the class
+        heading: An ancient art, *made simple*
+        body: >-
+          Our classes are designed for beginners as well as those looking to enhance their skills.
+          Learn basic patterns, intricate designs, bridal mehndi, Arabic styles and much more
+          through hands-on practice and step-by-step guidance.
+
+
+          We can supply all the mehndi materials, or you are welcome to bring your own.
+      - eyebrow: Good for you
+        heading: Why learn *mehndi*?
+        list:
+          - title: Focus.
+            text: It strengthens concentration and attention span.
+          - title: Fine motor skills.
+            text: Small, careful movements build control.
+          - title: Hand-eye coordination.
+            text: You turn a picture in your mind into a design on the hand.
+          - title: Calm.
+            text: A quiet way to unwind from a busy day.
+  - layout: timeline
+    tint: tint
+    eyebrow: Day by day
+    heading: What you will *learn*
+    timeline:
+      - date: Day 1
+        title: First shapes
+        text: >-
+          Introductions, then pencil and paper: circles, scallops, leaves, checks and mangos. How to
+          vary the pressure on a mehndi cone, a first one-finger design, and mehndi aftercare.
+      - date: Day 2
+        title: Working with cones
+        text: >-
+          How to drape the mehndi, basic shapes, flowers with different petals and borders, and
+          simple Arabic designs with thick and thin lines.
+      - date: Day 3
+        title: Borders and fillings
+        text: >-
+          Borders, squares, lotus and vines, fillings for shapes and empty space, mandala designs,
+          and a one-finger design on someone else.
+      - date: Day 4
+        title: Building a full hand
+        text: Finger and fingertip designs, how to start a full hand, sectionals and toppers.
+      - date: Day 5
+        title: Advanced shapes
+        text: >-
+          Elephants, peacocks and domes, combining shapes in one design, wrap-arounds and different
+          fillings.
+      - date: Day 6
+        title: Putting it together
+        text: A one-finger design in five minutes, and a full-hand design on someone else.
+  - layout: cta
+    heading: Would you like *to join*?
+    body: Write to us for the next dates and fees.
+    buttons:
+      - label: Ask a question
+        link: contact
+      - label: See open classes
+        link: https://reshuartlobby.brightpanda.app/
+        style: outline

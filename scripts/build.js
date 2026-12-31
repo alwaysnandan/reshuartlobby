@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const yaml = require('js-yaml');
 const { marked } = require('marked');
-const { create } = require('./render.js');
+const { create, esc, href } = require('./render.js');
 
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'dist');
@@ -22,6 +22,21 @@ for (const f of fs.readdirSync(at('content/pages')).filter(f => /\.ya?ml$/.test(
   fs.writeFileSync(path.join(OUT, slug + '.html'), r.page(slug, read('content/pages/' + f)));
   count++;
 }
+
+// addresses of the previous website lead to the matching page (a real page with that name always wins)
+const has = f => fs.existsSync(path.join(OUT, f));
+for (const [from, target] of Object.entries(read('content/redirects.yml'))) {
+  let to = href(target);
+  if (has(from + '.html')) continue;
+  if (!/^https?:/.test(to) && !has(to)) { console.warn(`Old address "${from}": page "${target}" no longer exists, using the home page`); to = 'index.html'; }
+  fs.writeFileSync(path.join(OUT, from + '.html'), `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>${esc(site.name)}</title><meta http-equiv="refresh" content="0; url=${esc(to)}"><link rel="canonical" href="${esc(to)}"></head><body><p><a href="${esc(to)}">Continue to ${esc(site.name)}</a></p></body></html>\n`);
+}
+// shown for addresses that don't exist, at any depth, on the studio's own domain and on github.io
+fs.writeFileSync(path.join(OUT, '404.html'), r.page('404', {
+  title: 'Page not found',
+  hero: { crumbs: 'Page not found', title: 'This page has *moved on*', lede: 'The page you are looking for is not here. Try the menu above, or start from the home page.', buttons: [{ label: 'Go to the home page', link: 'index' }, { label: 'Contact us', link: 'contact', style: 'outline' }] }
+}).replace('<head>', () => `<head><meta name="robots" content="noindex"><script>document.write('<base href="' + (/github\\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/') + '">')</script>`));
 
 // the editor, with the same renderer and libraries the build uses
 fs.cpSync(at('editor'), path.join(OUT, 'edit'), { recursive: true });

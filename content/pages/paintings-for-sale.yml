@@ -1,0 +1,61 @@
+title: Paintings for Sale
+description: Handmade paintings and drawings by Reshu Jain. Ask about a piece you like.
+hero:
+  crumbs: Gallery
+  title: Paintings *for sale*
+  lede: Handmade artwork by Reshu Jain.
+  buttons:
+    - label: Ask about a painting
+      link: contact
+sections:
+  - layout: gallery
+    gallery:
+      - title: Orchids · $100
+        category: With a price
+        image: uploads/painting-orchids.jpg
+      - title: Daisies in a jar · $85
+        category: With a price
+        image: uploads/painting-daisies.jpg
+      - title: Face · $79
+        category: With a price
+        image: uploads/painting-face.jpg
+      - title: Red flower · $69
+        category: With a price
+        image: uploads/painting-red-flower.jpg
+      - title: Ganesha · $50
+        category: With a price
+        image: uploads/painting-ganesha.jpg
+      - title: Rooster · $39
+        category: With a price
+        image: uploads/painting-rooster.jpg
+      - title: Autumn stream
+        category: Ask for the price
+        image: uploads/painting-autumn-stream.jpg
+      - title: Birch forest
+        category: Ask for the price
+        image: uploads/painting-birch-forest.jpg
+      - title: Portrait in red
+        category: Ask for the price
+        image: uploads/painting-red-portrait.jpg
+      - title: Portrait of a girl
+        category: Ask for the price
+        image: uploads/painting-portrait-girl.jpg
+      - title: Mother and child
+        category: Ask for the price
+        image: uploads/painting-mother-and-child.jpg
+      - title: “On Children” · Sold
+        category: Sold
+        image: uploads/painting-gibran-poem.png
+      - title: Family nameplate · Sold
+        category: Sold
+        image: uploads/painting-nameplate.png
+    footnote: Please ask first whether a painting is still available.
+  - layout: cta
+    heading: Found one *you love*?
+    body: Tell us which painting you like, or ask about one made for you.
+    buttons:
+      - label: Ask a question
+        link: contact
+      - label: See open classes
+        link: https://reshuartlobby.brightpanda.app/
+        style: outline

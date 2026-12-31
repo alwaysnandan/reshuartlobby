@@ -35,4 +35,8 @@ for (const f of fs.readdirSync(path.join(__dirname, '../content/pages'))) {
   assert.doesNotMatch(out, /data-(t|i|m|s|add|link|empty)=|class="ed-|undefined|\[object/); n++;
   assert.doesNotMatch(create({ marked, site, edit: true }).body(f, p), /undefined|\[object/); n++;
 }
+
+// addresses of the previous website lead to pages that exist
+const slugs = fs.readdirSync(path.join(__dirname, '../content/pages')).map(f => f.replace('.yml', ''));
+for (const [from, to] of Object.entries(read('content/redirects.yml'))) { assert.ok(/^https:/.test(to) || slugs.includes(to), `${from} leads to a missing page: ${to}`); n++; }
 console.log(n + ' checks passed');

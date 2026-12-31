@@ -64,7 +64,7 @@ document.querySelectorAll('.rv').forEach(x=>io.observe(x));
 const gal=document.querySelector('[data-gallery]');
 if(gal){
  const items=JSON.parse(gal.dataset.gallery);
- gal.innerHTML=items.map((it,i)=>`<figure data-cat="${it[2]}"><div class="art" style="aspect-ratio:${[4/5,1,4/6,4/4.6][i%4]}">${it[3]?'<img src="'+it[3]+'" alt="'+it[0]+'" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">':art(it[1],i+3)}</div><figcaption><small>${it[2]}</small>${it[0]}</figcaption></figure>`).join('');
+ gal.innerHTML=items.map((it,i)=>`<figure data-cat="${it[2]}"><div class="art"${it[3]?'':` style="aspect-ratio:${[4/5,1,4/6,4/4.6][i%4]}"`}>${it[3]?'<img src="'+it[3]+'" alt="'+it[0]+'" style="width:100%;height:auto;display:block">':art(it[1],i+3)}</div><figcaption><small>${it[2]}</small>${it[0]}</figcaption></figure>`).join('');
  gal.querySelectorAll('.art svg').forEach(s=>{s.style.height='100%'});
  const lb=document.createElement('div');lb.className='lightbox';document.body.appendChild(lb);lb.onclick=()=>lb.classList.remove('open');
  document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});

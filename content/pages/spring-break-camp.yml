@@ -1,0 +1,55 @@
+title: Spring Break Art Camp
+description: >-
+  A week of painting, clay, collage and crafts for children aged 5 to 12 at Reshu Art Lobby in
+  Ashburn, VA.
+hero:
+  crumbs: Classes
+  title: Spring break *art camp*
+  lede: >-
+    A week-long adventure of painting, drawing and crafting for children aged 5 to 12, in a fun and
+    supportive place.
+  art: watercolor
+  art_seed: 7
+  buttons:
+    - label: Ask about dates
+      link: contact
+sections:
+  - layout: facts
+    facts:
+      - label: Ages
+        value: 5 – 12
+      - label: Days
+        value: Monday to Friday
+      - label: Place
+        value: Ashburn studio
+      - label: Included
+        value: Art supplies & snacks
+  - layout: timeline
+    eyebrow: A week at camp
+    heading: What we *make*
+    intro: This was our last program. Each year brings new projects.
+    timeline:
+      - date: Day 1
+        title: Clay postage stamps
+        text: And a science quiz.
+      - date: Day 2
+        title: Glass painting
+        text: And a memory game.
+      - date: Day 3
+        title: Cling wrap art and collage
+        text: And group games.
+      - date: Day 4
+        title: Cricut machine
+        text: An introduction, and a design of your own.
+      - date: Day 5
+        title: Yarn and thread art
+        text: And games.
+  - layout: cta
+    heading: Dates for the *next camp*
+    body: Write to us and we will let you know as soon as they are set.
+    buttons:
+      - label: Ask a question
+        link: contact
+      - label: See open classes
+        link: https://reshuartlobby.brightpanda.app/
+        style: outline
